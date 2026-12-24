@@ -1,21 +1,18 @@
-import test from 'node:test';
-import assert from 'node:assert/strict';
-import { cleanLines } from '../web/model.mjs';
-test('trims, removes blanks and preserves first-seen order', () => {
-  assert.deepEqual(cleanLines('  Halifax\nLangley\nHalifax\n\nVancouver  '), {
-    text: 'Halifax\nLangley\nVancouver', count: 3, removed: 1,
-  });
-});
-test('supports Windows and old Mac line endings', () => {
-  assert.equal(cleanLines('a\r\nb\ra').text, 'a\nb');
-});
-test('empty text and whitespace produce an empty result', () => {
-  assert.deepEqual(cleanLines(' \n\t'), { text: '', count: 0, removed: 0 });
-});
-test('preserves case and Unicode', () => {
-  assert.equal(cleanLines('Québec\nquébec\n東京\nQuébec').text, 'Québec\nquébec\n東京');
-});
-test('treats markup as ordinary text', () => {
-  assert.equal(cleanLines('<script>alert(1)</script>\n<script>alert(1)</script>').text, '<script>alert(1)</script>');
-});
-test('rejects non-text input', () => { assert.throws(() => cleanLines(null), TypeError); });
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import {rotations, degrees, ticks, select} from '../web/model.mjs'
+import {choose} from '../web/ui.mjs'
+test('fractional clock and full rotation markers',()=>{
+  assert.equal(rotations(377,100),37.7)
+  assert.equal(ticks(377).length,37)
+  assert.equal(ticks(10).at(-1),100)
+  assert.equal(degrees(.25),90)
+  assert.equal(rotations(41,0),0)
+})
+test('extra records work in both filters and URL selection',()=>{
+  const data=[{id:'new',what:'J1234−5678',project:'Other',category:'Discovery'}]
+  assert.equal(select(data,'j1234-5678','Other','').length,1)
+  assert.equal(select(data,'','Other','Model').length,0)
+  assert.deepEqual(choose(['new','new'],data,[]),['new','new'])
+  assert.deepEqual(choose(['unknown','new'],data,[]),[])
+})

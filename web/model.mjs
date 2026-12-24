@@ -1,7 +1,16 @@
-// Keep transformations separate from the DOM so they can be tested directly.
-export function cleanLines(text) {
-  if (typeof text !== 'string') throw new TypeError('Expected text');
-  const lines = text.split(/\r\n|\r|\n/).map(line => line.trim()).filter(Boolean);
-  const unique = [...new Set(lines)];
-  return { text: unique.join('\n'), count: unique.length, removed: lines.length - unique.length };
+export function rotations(rate, ms){
+  return rate*ms/1000
+}
+export function degrees(turns){
+  return (turns-Math.floor(turns))*360
+}
+export function ticks(rate, ms=100){
+  const n=rotations(rate,ms)
+  return Array.from({length:Math.floor(n)},(_,i)=>100*(i+1)/n)
+}
+export function select(rows, query, project, category){
+  const normal=s=>s.toLowerCase().replaceAll('−','-')
+  const term=normal(query.trim())
+  return rows.filter(r=>(!project||r.project===project)&&(!category||r.category===category)&&
+   normal([r.what,r.project,r.event,r.date,r.mark,r.explanation].join(' ')).includes(term))
 }

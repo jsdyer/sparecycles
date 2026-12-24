@@ -1,40 +1,50 @@
 <!doctype html>
-<html lang="en-CA" data-theme="forest">
+<html lang="en-CA" data-theme="cobalt">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="{{DESCRIPTION}}">
-  <title>{{TITLE}} · CoolCode</title>
+  <title>Explore volunteer computing discoveries and compare pulsar speeds · CoolCode</title>
   <link rel="stylesheet" href="./style.css">
   <script type="module" src="./app.mjs"></script>
   {{VISIT_COUNTER}}
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <meta name="referrer" content="no-referrer">
 </head>
 <body data-tool-id="{{TOOL_ID}}">
-  <a class="skip" href="#main">Skip to content</a>
-  <header><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="{{SOURCE_URL}}">Source &amp; instructions ↗</a></header>
-  <main id="main">
-    <h1>{{TITLE}}</h1>
-    <p class="intro">{{DESCRIPTION}}</p>
-    {{COMMITMENTS}}
-    <section aria-labelledby="example-title">
-      <h2 id="example-title">Remove duplicate lines</h2>
-      <p>Edit the city names or paste your own list, one item per line. The first copy of each line keeps its place.</p>
-      <p id="status" role="status" aria-live="polite">3 unique lines. 1 duplicate removed.</p>
-      <div class="panels">
-        <div><label for="input">Original lines</label><textarea id="input" rows="5" maxlength="100000" spellcheck="false" placeholder="Paste one item per line">Halifax
-Langley
-Halifax
-Vancouver</textarea></div>
-        <div><label for="output">Cleaned lines</label><textarea id="output" rows="5" readonly spellcheck="false">Halifax
-Langley
-Vancouver</textarea></div>
-      </div>
-      <div class="actions"><button id="sample" type="button">Restore example</button><button id="clear" type="button">Clear</button><button id="copy" type="button" hidden>Copy result</button></div>
-      <noscript><p>This tool needs JavaScript to process your text. The source is available above.</p></noscript>
-    </section>
-    <!-- common-use-links -->
-    <aside aria-label="Privacy"><strong>Stays on your device.</strong> The browser processes your text in this tab. Reloading clears it.</aside>
-  </main>
-  <footer>Part of <a href="https://coolcode.ca/">the CoolCode collection</a>. {{ISSUE_LINK}}</footer>
-</body>
-</html>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><a href="https://coolcode.ca/">← CoolCode</a><strong>{{TITLE}}</strong><a href="{{SOURCE_URL}}">Source ↗</a></header>
+<main id="main">
+<section id="comparison" aria-labelledby="headline">
+<div class="lead"><div class="eyebrow">Volunteer computing · Radio and gamma rays</div>
+<h1 id="headline">What did idle<br>computers <em>find?</em></h1>
+<p class="intro">Among the discoveries were neutron stars that spin hundreds of times a second. Slow down two of them and watch the gap open up.</p>
+{{COMMITMENTS}}</div>
+<div class="panel console">
+<div class="line"><h2>Pulsar clock</h2><span class="eyebrow">100 ms in 15 seconds</span></div>
+<div class="tools"><button id="fast">Widest gap</button><button id="twins">Same study</button><button id="reset">Reset pair</button><a id="perma" href="#comparison">Pair link</a></div>
+<div class="two">
+<section class="gauge"><label>Star A<select id="a"></select></label><div class="readout"><div class="dial" aria-hidden="true"><i id="da"></i></div><div><b id="aa"></b><div id="fa"></div><a id="sa" target="_blank" rel="noreferrer"></a></div></div><div class="trace" id="ta" aria-hidden="true"></div></section>
+<section class="gauge"><label>Star B<select id="b"></select></label><div class="readout"><div class="dial" aria-hidden="true"><i id="db"></i></div><div><b id="bb"></b><div id="fb"></div><a id="sb" target="_blank" rel="noreferrer"></a></div></div><div class="trace" id="tb" aria-hidden="true"></div></section>
+</div>
+<div class="player"><button id="play">▶ Play slowly</button><label>Elapsed time <output id="clock" for="scrub">100 ms</output><input type="range" min="0" max="100" value="100" step="0.1" id="scrub"></label></div>
+<div class="ratio" id="ratio"></div>
+<details><summary>How to read the clock</summary>
+<p>The same 100 milliseconds spans both strips. Each tall tick marks a full turn since an arbitrary starting position. The dials show the remaining fraction of a rotation. Absolute beam orientations and arrival times are unknown here.</p>
+<p>Turns = published rotations per second × milliseconds ÷ 1,000. Both beams begin pointing up. The numbers use rounded, constant rates. The drawings illustrate rotation, not measured light curves or the number of detected photons. Playback runs 150 times slower than real time and stops after 15 seconds.</p></details>
+</div>
+</section>
+<section id="archive" aria-labelledby="records">
+<div class="eyebrow">Selected results · 2010–2026</div><h2 id="records">Follow the science</h2>
+<p class="explain">Open any record to see what the researchers learned. Results can overlap. A milestone may include discoveries already listed here.</p>
+<div class="filters"><label>Search the record<input type="search" id="query" placeholder="Try Parkes or asteroid" autocomplete="off"></label><label>Project<select id="project"></select></label><label>Result<select id="type"></select></label><button id="clear">Clear</button></div>
+<div class="line"><strong id="count" role="status"></strong><button id="csv">Download results ↓</button></div>
+<div class="library"><div id="list" role="region" aria-label="Matching research"></div><article id="story" class="panel" tabindex="-1"></article></div>
+</section>
+<!-- common-use-links -->
+<section class="endnote"><h2>What the records cover</h2>
+<p class="explain">A curated edition reviewed December 23, 2026. Dates refer to releases or publications, including the first arXiv submissions for the asteroid studies. A project result cannot identify what any one volunteer’s computer found. Only five selected pulsars have comparable point estimates here.</p>
+<p class="explain">Search and playback stay in this tab. The link remembers only public record IDs. Opening an external source contacts that publisher.</p>
+<div class="tools"><a href="./results.json">Research data</a><a href="https://coolcode.ca/starlisten/">Star Listen</a><a href="https://coolcode.ca/skyarchive/">Sky Archive</a><a href="https://coolcode.ca/orbitalcensus/">Orbital Census</a></div></section>
+<noscript>Enable JavaScript to compare the records or open the research data directly.</noscript>
+</main><footer class="site-end"><a href="{{SOURCE_URL}}">View code and methods</a>{{ISSUE_LINK}}</footer></body></html>

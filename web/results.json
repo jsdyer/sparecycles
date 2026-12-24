@@ -1,0 +1,179 @@
+{
+  "edition": "2026-12-23",
+  "pair": [
+    "j2007",
+    "j2039"
+  ],
+  "records": [
+    {
+      "id": "j2007",
+      "project": "Einstein@Home",
+      "date": "2010-08-12",
+      "category": "Discovery",
+      "event": "A fast spinner without a partner",
+      "mark": "41 turns/s",
+      "what": "PSR J2007+2722",
+      "explanation": "Computers in the United States and Germany picked a repeating pattern out of Arecibo radio observations. The neutron star appeared to be alone, raising the possibility that it once had a companion and lost it.",
+      "source": "https://www.aei.mpg.de/219343/einstein-home-citizen-scientists-in-the-usa-and-germany-discover-a-new-pulsar-in-arecibo-telescope-data",
+      "spin": 41
+    },
+    {
+      "id": "parkes",
+      "project": "Einstein@Home",
+      "date": "2013-08-29",
+      "category": "Discovery",
+      "event": "Old data, new pulsars",
+      "mark": "24",
+      "what": "radio pulsars",
+      "explanation": "Nearly 200,000 personal computers revisited radio data from Parkes in Australia. New search techniques revealed pulsars that earlier analyses had missed.",
+      "source": "https://www.aei.mpg.de/197677/neutron-stars-in-the-computer-cloud"
+    },
+    {
+      "id": "fermi",
+      "project": "Einstein@Home",
+      "date": "2013-11-26",
+      "category": "Discovery",
+      "event": "A new use for Fermi observations",
+      "mark": "4",
+      "what": "gamma-ray pulsars",
+      "explanation": "Researchers combined volunteer processing time and new search methods to spot four pulsars in observations already made by NASA’s Fermi space telescope.",
+      "source": "https://www.aei.mpg.de/201489/home-computers-discover-gamma-ray-pulsars"
+    },
+    {
+      "id": "lowell",
+      "project": "Asteroids@home",
+      "date": "2016-01-12",
+      "category": "Model",
+      "event": "Shapes from intermittent light",
+      "mark": "328",
+      "what": "new asteroid models",
+      "explanation": "The team analysed brightness measurements for the first 100,000 numbered asteroids in the Lowell database. Elongated objects vary more in brightness, making them easier to model. The results favour those shapes.",
+      "source": "https://arxiv.org/abs/1601.02909"
+    },
+    {
+      "id": "j1913",
+      "project": "Einstein@Home",
+      "date": "2016-12-08",
+      "category": "Discovery",
+      "event": "Two stars in a tight orbit",
+      "mark": "37 turns/s",
+      "what": "PSR J1913+1102",
+      "explanation": "A 2012 Einstein@Home identification led to years of repeated Arecibo observations. They showed two neutron stars circling each other in a little under five hours. The source gives the pulsar’s rotation period as 27.2 milliseconds, rounded to 37 turns per second here.",
+      "source": "https://www.aei.mpg.de/192911/home-computers-discover-a-record-breaking-pulsar-neutron-star-system",
+      "spin": 37
+    },
+    {
+      "id": "dozen",
+      "project": "Einstein@Home",
+      "date": "2017-01-11",
+      "category": "Discovery",
+      "event": "A dozen plus one",
+      "mark": "13",
+      "what": "pulsars reported together",
+      "explanation": "Roughly 10,000 CPU core-years went into searching Fermi’s gamma-ray data in this survey. Researchers reported 13 discoveries together, including a pulsar that abruptly sped up.",
+      "source": "https://www.aei.mpg.de/192132/one-dozen-and-one-neutron-stars"
+    },
+    {
+      "id": "j1035",
+      "project": "Einstein@Home",
+      "date": "2018-02-28",
+      "category": "Discovery",
+      "event": "A whisper in the radio data",
+      "mark": "348 turns/s",
+      "what": "PSR J1035−6720",
+      "explanation": "After the initial gamma-ray discovery, astronomers checked archived and new observations from Parkes. One star from this pair of discoveries left a very faint radio trace.",
+      "source": "https://www.aei.mpg.de/172466/einstein-home-discovers-first-millisecond-pulsar-visible-only-in-gamma-rays?c=26160",
+      "spin": 348
+    },
+    {
+      "id": "j1744",
+      "project": "Einstein@Home",
+      "date": "2018-02-28",
+      "category": "Discovery",
+      "event": "Visible in gamma rays alone",
+      "mark": "213 turns/s",
+      "what": "PSR J1744−7619",
+      "explanation": "The second star in this study had no detected radio pulses. One possible explanation is geometry. Its radio beams might miss Earth even as gamma rays sweep past us.",
+      "source": "https://www.aei.mpg.de/172466/einstein-home-discovers-first-millisecond-pulsar-visible-only-in-gamma-rays?c=26160",
+      "spin": 213
+    },
+    {
+      "id": "wise",
+      "project": "Asteroids@home",
+      "date": "2018-07-05",
+      "category": "Model",
+      "event": "Two ways of seeing the same rock",
+      "mark": "662",
+      "what": "new asteroid models",
+      "explanation": "Combining visible light from the Lowell database and thermal measurements from WISE yielded about 900 unique shape models. Of these, 662 were new. Existing models gave researchers a check on the method.",
+      "source": "https://arxiv.org/abs/1807.02083"
+    },
+    {
+      "id": "gaia",
+      "project": "Asteroids@home",
+      "date": "2019-09-20",
+      "category": "Model",
+      "event": "An extra view from Gaia",
+      "mark": "762",
+      "what": "new asteroid models",
+      "explanation": "For about 5,400 objects, the authors combined Gaia and Lowell observations. They obtained roughly 1,100 unique models, including 762 new ones. A larger input catalogue would not necessarily deliver the same proportion.",
+      "source": "https://arxiv.org/abs/1909.09395"
+    },
+    {
+      "id": "spider",
+      "project": "Einstein@Home",
+      "date": "2020-10-22",
+      "category": "Discovery",
+      "event": "A heavyweight paired with a flyweight",
+      "mark": ">30,000 rpm",
+      "what": "PSR J1653−0158",
+      "explanation": "About 10,000 graphics cards helped identify a neutron star in Fermi observations. The source reports a lower bound on the rotation rate here, so this record stays out of the exact-rate comparison.",
+      "source": "https://www.aei.mpg.de/545717/superschwergewicht-und-fliegengewicht-im-kosmischen-tanz"
+    },
+    {
+      "id": "j2039",
+      "project": "Einstein@Home",
+      "date": "2021-02-02",
+      "category": "Discovery",
+      "event": "An unidentified source gets a name",
+      "mark": "377 turns/s",
+      "what": "PSR J2039−5617",
+      "explanation": "Repeated optical observations helped narrow the search. Volunteer computers found the gamma-ray pulses of this rapidly rotating neutron star in a binary system.",
+      "source": "https://www.aei.mpg.de/283541/einstein-home-reveals-true-identity-of-mysterious-gamma-ray-source?c=43608",
+      "spin": 377
+    },
+    {
+      "id": "orphan",
+      "project": "MilkyWay@home",
+      "date": "2022-02-17",
+      "category": "Model",
+      "event": "Weighing a galaxy that came apart",
+      "mark": "20 ± 3 million",
+      "what": "solar masses",
+      "explanation": "Working back from the Orphan–Chenab stream of stars, researchers simulated the dwarf galaxy the Milky Way pulled apart. The estimated starting mass depends on the assumed orbit and gravitational field. The model left out the Large Magellanic Cloud.",
+      "source": "https://milkyway.cs.rpi.edu/milkyway/publications/Mendelsohn_2022.pdf#page=1"
+    },
+    {
+      "id": "birthday",
+      "project": "Einstein@Home",
+      "date": "2025-02-19",
+      "category": "Milestone",
+      "event": "Two decades of shared computing",
+      "mark": "20 years",
+      "what": "since the 2005 launch",
+      "explanation": "The anniversary report counted 55 radio and 39 previously unknown gamma-ray pulsars found through Einstein@Home. These cumulative figures overlap earlier reports. Nearly half a million people had taken part.",
+      "source": "https://www.aei.mpg.de/1226437/happy-20th-birthday-einstein-home"
+    },
+    {
+      "id": "seti",
+      "project": "SETI@home",
+      "date": "2026-01-12",
+      "category": "Follow-up",
+      "event": "The search after the screensaver",
+      "mark": "100",
+      "what": "signals selected for a second look",
+      "explanation": "Millions of people contributed between 1999 and 2020. Berkeley researchers narrowed a pool of roughly a million candidates to 100 for follow-up with the FAST radio telescope. This was a shortlist for repeat observations. No extraterrestrial origin was established.",
+      "source": "https://news.berkeley.edu/2026/01/12/for-21-years-enthusiasts-used-their-home-computers-to-search-for-et-uc-berkeley-scientists-are-homing-in-on-100-signals-they-found/"
+    }
+  ]
+}

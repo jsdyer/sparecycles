@@ -1,16 +1,23 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "sparecycles",
+  "title": "Spare Cycles",
+  "description": "Trace the astronomy discoveries made with volunteer computers and compare real pulsars on a slowed-down clock.",
+  "category": "field-kit",
+  "tags": [
+    "astronomy",
+    "BOINC",
+    "SETI",
+    "Einstein@Home",
+    "pulsars",
+    "volunteer computing"
+  ],
+  "icon": "cpu",
+  "url": "/sparecycles/",
+  "source": "https://github.com/jsdyer/sparecycles",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "reference",
+    "detail": "Selected research results from universities, researchers and observatories. The pulse comparison uses published rotation rates with a labelled time scale."
   }
 }
